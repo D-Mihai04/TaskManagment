@@ -275,6 +275,7 @@ public class TaskManagement {
     public void loadData() {
 
         DataPersistance.deserialize(this,"task_data.ser",taskView);
+        updateView();
     }
 
 
